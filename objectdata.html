@@ -1,0 +1,79 @@
+<html>
+
+<head>
+    <title>Object Data Structure and Array</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fb;
+            color: #1f2937;
+            margin: 0;
+            padding: 24px;
+        }
+
+        .container {
+            max-width: 640px;
+            margin: 40px auto;
+            padding: 24px;
+            background-color: #ffffff;
+            border: 1px solid #dbe2ea;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        h1 {
+            color: #1d4ed8;
+            font-size: 24px;
+            margin-top: 0;
+            margin-bottom: 18px;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 10px;
+        }
+
+        p {
+            background-color: #f8fafc;
+            border-left: 4px solid #3b82f6;
+            padding: 10px 14px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Object Data Structure and Array</h1>
+        <p id="profile"></p>
+        <p id="pet"></p>
+        <p id="favcolor"></p>
+        <p id="before"></p>
+        <p id="after"></p>
+    </div>
+
+    <script>
+        var student = {
+            name: "Aarav",
+            age: 13,
+            grade: 8,
+            hobby: "Sketching",
+            favSport: "Badminton"
+        };
+
+        var colors = ["violet", "amber", "teal", "coral", "indigo"];
+
+        document.getElementById("profile").innerHTML =
+            "Name: " + student.name + " | Favourite sport: " + student["favSport"];
+        document.getElementById("pet").innerHTML = "Pet: " + student.pet;
+        document.getElementById("favcolor").innerHTML =
+            "My favourite colour is " + colors[3];
+        document.getElementById("before").innerHTML =
+            "Before pop: " + colors.join(" * ") + " (" + colors.length + " colours)";
+
+        colors.pop();
+
+        document.getElementById("after").innerHTML =
+            "After pop: " + colors.join(" * ") + " (" + colors.length + " colours)";
+    </script>
+</body>
+
+</html>
